@@ -74,9 +74,13 @@ API dapat digunakan tanpa API key.
 Screenshot aplikasi akan ditambahkan pada folder `screenshots`.
 
 - Empty State
+  <img width="1178" height="855" alt="empty" src="https://github.com/user-attachments/assets/59e2bc45-8ab7-403b-b291-1e4e1ea2e65f" />
 - Loading State
+  <img width="1178" height="975" alt="loading" src="https://github.com/user-attachments/assets/ad29f7e8-5dc9-4ede-89ff-206030043fc5" />
 - Success State
+  <img width="738" height="1600" alt="success" src="https://github.com/user-attachments/assets/0164b5f7-861b-43f9-8fdb-59c4c8ea01a7" />
 - Error State
+  <img width="1178" height="941" alt="error" src="https://github.com/user-attachments/assets/0ca33e8f-cabe-4211-922c-82a624435e5f" />
 
 ## Link Google Docs TP20
 https://docs.google.com/document/d/1wxN9q-mopkQoSFBgcRfqXi-q6gsovppW7u1H-mj1Fz8/edit?usp=sharing
