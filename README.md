@@ -67,7 +67,7 @@ API dapat digunakan tanpa API key.
 
 ## 📱 Expo Snack
 
-[Klik di sini untuk mencoba WeatherFinder di Expo Snack](https://snack.expo.dev/@gladys_expo/weather-finder)
+https://snack.expo.dev/@gladys_expo/weather-finder
 
 ## 📸 Screenshot Aplikasi
 
@@ -83,7 +83,7 @@ Screenshot aplikasi akan ditambahkan pada folder `screenshots`.
   <img width="1178" height="941" alt="error" src="https://github.com/user-attachments/assets/0ca33e8f-cabe-4211-922c-82a624435e5f" />
 
 ## Link Google Docs TP20
-https://docs.google.com/document/d/1wxN9q-mopkQoSFBgcRfqXi-q6gsovppW7u1H-mj1Fz8/edit?usp=sharing
+https://docs.google.com/document/d/1ggi-W314mxtVTmIWqtWFsWk_ISUHC4GEBNUnlvDTrWg/edit?usp=sharing
 
 ## 👩‍💻 Author
 
