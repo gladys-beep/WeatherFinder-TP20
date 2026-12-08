@@ -83,9 +83,9 @@ https://docs.google.com/document/d/1wxN9q-mopkQoSFBgcRfqXi-q6gsovppW7u1H-mj1Fz8/
 
 ## 👩‍💻 Author
 
-Nama: Gladys Huang
-NIM: 253303620001
-Universitas: Universitas Prima Indonesia
+- Nama: Gladys Huang
+- NIM: 253303620001
+- Universitas: Universitas Prima Indonesia
 
 ---
 
