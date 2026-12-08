@@ -42,7 +42,7 @@ API dapat digunakan tanpa API key.
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/USERNAME/WeatherFinder-TP20.git
+   git clone https://github.com/gladys-beep/WeatherFinder-TP20
    ```
 
 2. Masuk ke folder project:
